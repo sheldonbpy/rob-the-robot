@@ -44,7 +44,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-On Windows you can double-click `start_app.bat` after the first two steps. Type an email, press Send it, and see what the assistant does with and without the rule.
+On Windows you can double-click `start_app.bat` after the first two steps. Type an email, press Send it, and see what the assistant does with and without the rule. The game only opens on your own computer.
 
 ## Run the tests
 

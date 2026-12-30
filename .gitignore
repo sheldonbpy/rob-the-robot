@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.work/
+start_night.bat
+.streamlit/secrets.toml

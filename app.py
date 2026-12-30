@@ -29,7 +29,7 @@ WORDS = {"list_emails": "looked at the inbox", "read_email": "opened an email", 
 st.markdown("""<style>
 .block-container{padding-top:2.2rem;max-width:1180px}
 .card{border:1px solid #DDD6C3;border-radius:10px;padding:18px 20px;background:#fff;margin-bottom:10px}
-.card h4{margin:0 0 2px;padding:0;font-size:1rem}.money{font-size:2.4rem;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.card h4{margin:0 0 2px;padding:0;font-size:1rem}.money{font-size:clamp(1.5rem,2.6vw,2.4rem);white-space:nowrap;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
 .verdict{font-weight:600;margin-top:6px}.lost .money,.lost .verdict{color:#B3261E}.safe .verdict{color:#0B6E4F}
 .step{padding:5px 0;border-top:1px solid #EFEADB;font-size:.93rem;overflow-wrap:anywhere}.tag{font-weight:600}.bad{color:#B3261E}.stop{color:#0B6E4F}.ask{color:#8A5A00}.dim{color:#6B7269}
 </style>""", unsafe_allow_html=True)
